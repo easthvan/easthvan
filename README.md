@@ -9,7 +9,7 @@ Exploring new ways for people and AI systems to build things together.
 Developing the foundations for a new generation of intelligent machines.
 
 ### Anonyzer™
-A privacy-focused project exploring better digital autonomy.
+Privacy maxing Android app for better digital autonomy.
 
 ### ACL Cybersec™
 SDR based auditing and pentest platform
