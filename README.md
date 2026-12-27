@@ -2,16 +2,19 @@
 
 A selection of independent software, research and technology projects in development.
 
-### AI Coop Studio
+### AI Coop Studio™
 Exploring new ways for people and AI systems to build things together.
 
-### AI Coop Core
+### AI Coop Core™
 Developing the foundations for a new generation of intelligent machines.
 
-### Anonyzer
+### Anonyzer™
 A privacy-focused project exploring better digital autonomy.
 
-### Autozer
+### ACL Cybersec™
+SDR based auditing and pentest platform
+
+### Autozer™
 A focused technology project built around simplicity and practical use.
 
 ### BioMorse
